@@ -215,7 +215,7 @@ const Nav = ({ isHome }) => {
   const ResumeLink = (
     <a
       className="resume-button"
-      href="https://cv.enoal.fr"
+      href={t('nav.resumeUrl')}
       target="_blank"
       rel="noopener noreferrer"
       data-umami-event="cv-click"

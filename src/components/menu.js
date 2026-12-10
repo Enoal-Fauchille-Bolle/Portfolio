@@ -282,7 +282,7 @@ const Menu = () => {
             )}
 
             <a
-              href="https://cv.enoal.fr"
+              href={t('nav.resumeUrl')}
               className="resume-link"
               target="_blank"
               rel="noopener noreferrer"
